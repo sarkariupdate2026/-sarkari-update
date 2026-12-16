@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarkari Update | सरकारी नौकरी और रिजल्ट</title>
+<meta name="description" content="Sarkari Update पर सरकारी नौकरी, रिजल्ट, एडमिट कार्ड और भर्ती की जानकारी पाएं।">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f3f5;color:#222;font-family:Arial,sans-serif}
+header{background:#a71920;color:white;text-align:center;padding:25px 10px}
+header h1{margin:0;font-size:34px}
+header p{margin:8px}
+nav{background:#222;text-align:center;padding:12px}
+nav a{color:white;text-decoration:none;padding:10px;font-size:14px;display:inline-block}
+nav a:hover{background:#a71920}
+main{max-width:1100px;margin:20px auto;padding:0 12px}
+.notice{background:#fff0c9;padding:15px;text-align:center}
+.search{width:100%;padding:15px;margin:18px 0;border:1px solid #aaa;border-radius:5px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card,.section{background:white;border:1px solid #ddd;border-radius:5px}
+.card{text-align:center;padding:20px}
+.card h3{color:#a71920;margin:5px}
+.section{margin-top:20px;overflow:hidden}
+.section h2{background:#a71920;color:white;margin:0;padding:13px;font-size:19px}
+.job{padding:14px;border-bottom:1px solid #eee;display:flex;justify-content:space-between;gap:10px}
+.job a{color:#0645ad;font-weight:bold;text-decoration:none}
+footer{background:#222;color:white;text-align:center;padding:25px;margin-top:30px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr)}.job{flex-wrap:wrap}header h1{font-size:27px}}
+</style>
+</head>
+<body>
+<header>
+<h1>SARKARI UPDATE</h1>
+<p>सरकारी नौकरी की हर अपडेट सबसे पहले</p>
+<p>आपका अपना सरकारी सूचना पोर्टल</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#jobs">Latest Jobs</a>
+<a href="#results">Results</a>
+<a href="#admit">Admit Card</a>
+<a href="#answer">Answer Key</a>
+</nav>
+<main>
+<div class="notice">
+<strong>Welcome to Sarkari Update!</strong><br>
+सरकारी नौकरी, रिजल्ट और परीक्षा की जानकारी एक ही जगह।
+</div>
+<input class="search" id="search" placeholder="यहाँ नौकरी या रिजल्ट खोजें..." oninput="filterJobs()">
+<div class="grid">
+<div class="card"><h3>Latest Jobs</h3>नई सरकारी भर्तियाँ</div>
+<div class="card"><h3>Results</h3>परीक्षा परिणाम</div>
+<div class="card"><h3>Admit Card</h3>प्रवेश पत्र</div>
+<div class="card"><h3>Answer Key</h3>उत्तर कुंजी</div>
+<div class="card"><h3>Admission</h3>प्रवेश जानकारी</div>
+<div class="card"><h3>Syllabus</h3>पाठ्यक्रम</div>
+</div>
+<section class="section" id="jobs">
+<h2>Latest Government Jobs</h2>
+<div id="jobList">
+<div class="job"><span>SSC भर्ती की जानकारी</span><a href="https://ssc.gov.in/">Official Website</a></div>
+<div class="job"><span>Railway भर्ती की जानकारी</span><a href="https://www.rrbcdg.gov.in/">Official Website</a></div>
+<div class="job"><span>UPSC भर्ती की जानकारी</span><a href="https://upsc.gov.in/">Official Website</a></div>
+<div class="job"><span>IBPS बैंक भर्ती</span><a href="https://www.ibps.in/">Official Website</a></div>
+</div>
+</section>
+<section class="section" id="results">
+<h2>Latest Results</h2>
+<div class="job"><span>SSC Results</span><a href="https://ssc.gov.in/">Check Here</a></div>
+<div class="job"><span>UPSC Results</span><a href="https://upsc.gov.in/">Check Here</a></div>
+</section>
+<section class="section" id="admit">
+<h2>Admit Card</h2>
+<div class="job"><span>SSC Admit Card</span><a href="https://ssc.gov.in/">Check Here</a></div>
+</section>
+<section class="section" id="answer">
+<h2>Answer Key</h2>
+<div class="job"><span>SSC Answer Key</span><a href="https://ssc.gov.in/">Check Here</a></div>
+</section>
+<section class="section">
+<h2>About Us</h2>
+<div style="padding:15px">Sarkari Update एक स्वतंत्र सूचना वेबसाइट है। हम सरकारी नौकरी और परीक्षा संबंधी जानकारी उपलब्ध कराते हैं। अंतिम जानकारी आधिकारिक वेबसाइट से जरूर जाँचें।</div>
+</section>
+</main>
+<footer>
+<h3>SARKARI UPDATE</h3>
+<p>यह एक स्वतंत्र वेबसाइट है, सरकारी वेबसाइट नहीं।</p>
+<p>© 2026 Sarkari Update</p>
+</footer>
+<script>
+function filterJobs(){
+let q=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.job').forEach(j=>{
+j.style.display=j.innerText.toLowerCase().includes(q)?'flex':'none';
+});
+}
+</script>
+</body>
+</html>
